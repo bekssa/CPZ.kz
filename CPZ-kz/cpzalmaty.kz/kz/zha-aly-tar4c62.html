@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+<html lang="kz-kz" dir="ltr">
+
+<!-- Mirrored from cpzalmaty.kz/kz/zha-aly-tar?start=80 by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 22 Feb 2026 11:45:16 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+	<!-- <meta name="viewport" content="width=device-width, initial-scale=1.0" /> -->
+	<meta charset="utf-8" />
+	<base  />
+	<meta name="keywords" content=" ЦЕНТР ПСИХИЧЕСКОГО ЗДОРОВЬЯ" />
+	<meta name="description" content=" ЦЕНТР ПСИХИЧЕСКОГО ЗДОРОВЬЯ" />
+	<title>Жаңалықтар</title>
+	<link href="zha-aly-tarc0d0?format=feed&amp;type=rss" rel="alternate" type="application/rss+xml" title="RSS 2.0" />
+	<link href="zha-aly-tar7b17?format=feed&amp;type=atom" rel="alternate" type="application/atom+xml" title="Atom 1.0" />
+	<link href="https://cpzalmaty.kz/templates/gncmsk/favicon.ico" rel="shortcut icon" type="image/vnd.microsoft.icon" />
+	<link href="../components/com_rsform/assets/calendar/calendar.css" rel="stylesheet" />
+	<link href="../components/com_rsform/assets/css/front.css" rel="stylesheet" />
+	<link href="http://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet" />
+	<link href="../modules/mod_djimageslider/themes/default/css/djimageslider.css" rel="stylesheet" />
+	<link href="../media/jui/css/chosen3fa2.css?3bb46645be5cc777617570ca4acf2158" rel="stylesheet" />
+	<link href="../media/com_finder/css/finder3fa2.css?3bb46645be5cc777617570ca4acf2158" rel="stylesheet" />
+	<link href="../media/mod_languages/css/template3fa2.css?3bb46645be5cc777617570ca4acf2158" rel="stylesheet" />
+	<style>
+
+	h1, h2, h3, h4, h5, h6, .site-title {
+		font-family: 'Open Sans', sans-serif;
+	}
+	body.site {
+		border-top: 3px solid #0088cc;
+		background-color: #f4f6f7;
+	}
+	a {
+		color: #0088cc;
+	}
+	.nav-list > .active > a,
+	.nav-list > .active > a:hover,
+	.dropdown-menu li > a:hover,
+	.dropdown-menu .active > a,
+	.dropdown-menu .active > a:hover,
+	.nav-pills > .active > a,
+	.nav-pills > .active > a:hover,
+	.btn-primary {
+		background: #0088cc;
+	}
+	</style>
+	<script src="../media/jui/js/jquery.min3fa2.js?3bb46645be5cc777617570ca4acf2158"></script>
+	<script src="../media/jui/js/jquery-noconflict3fa2.js?3bb46645be5cc777617570ca4acf2158"></script>
+	<script src="../media/jui/js/jquery-migrate.min3fa2.js?3bb46645be5cc777617570ca4acf2158"></script>
+	<script src="../media/system/js/caption3fa2.js?3bb46645be5cc777617570ca4acf2158"></script>
+	<script src="../media/jui/js/bootstrap.min3fa2.js?3bb46645be5cc777617570ca4acf2158"></script>
+	<script src="../components/com_rsform/assets/js/script.js"></script>
+	<script src="../media/djextensions/jquery-easing/jquery.easing.min.js" defer></script>
+	<script src="../modules/mod_djimageslider/assets/js/sliderf77b.js?v=3.2.1" defer></script>
+	<script src="../media/jui/js/chosen.jquery.min3fa2.js?3bb46645be5cc777617570ca4acf2158"></script>
+	<script src="../media/jui/js/jquery.autocomplete.min3fa2.js?3bb46645be5cc777617570ca4acf2158"></script>
+	<script>
+jQuery(window).on('load',  function() {
+				new JCaption('img.caption');
+			});
+	jQuery(function ($) {
+		initChosen();
+		$("body").on("subform-row-add", initChosen);
+
+		function initChosen(event, container)
+		{
+			container = container || document;
+			$(container).find(".advancedSelect").chosen({"disable_search_threshold":10,"search_contains":true,"allow_single_deselect":true,"placeholder_text_multiple":"Type or select some options","placeholder_text_single":"\u0412\u044b\u0431\u0435\u0440\u0438\u0442\u0435 \u0437\u043d\u0430\u0447\u0435\u043d\u0438\u0435","no_results_text":"\u0420\u0435\u0437\u0443\u043b\u044c\u0442\u0430\u0442\u044b \u043d\u0435 \u0441\u043e\u0432\u043f\u0430\u0434\u0430\u044e\u0442"});
+		}
+	});
+	jQuery(function($){ initTooltips(); $("body").on("subform-row-add", initTooltips); function initTooltips (event, container) { container = container || document;$(container).find(".hasTooltip").tooltip({"html": true,"container": "body"});} });
+jQuery(document).ready(function() {
+	var value, searchword = jQuery('#mod-finder-searchword210');
+
+		// Get the current value.
+		value = searchword.val();
+
+		// If the current value equals the default value, clear it.
+		searchword.on('focus', function ()
+		{
+			var el = jQuery(this);
+
+			if (el.val() === 'Текст для поиска...')
+			{
+				el.val('');
+			}
+		});
+
+		// If the current value is empty, set the previous value.
+		searchword.on('blur', function ()
+		{
+			var el = jQuery(this);
+
+			if (!el.val())
+			{
+				el.val(value);
+			}
+		});
+
+		jQuery('#mod-finder-searchform210').on('submit', function (e)
+		{
+			e.stopPropagation();
+			var advanced = jQuery('#mod-finder-advanced210');
+
+			// Disable select boxes with no value selected.
+			if (advanced.length)
+			{
+				advanced.find('select').each(function (index, el)
+				{
+					var el = jQuery(el);
+
+					if (!el.val())
+					{
+						el.attr('disabled', 'disabled');
+					}
+				});
+			}
+		});
+	var suggest = jQuery('#mod-finder-searchword210').autocomplete({
+		serviceUrl: '/kz/component/finder/?task=suggestions.suggest&amp;format=json&amp;tmpl=component',
+		paramName: 'q',
+		minChars: 1,
+		maxHeight: 400,
+		width: 300,
+		zIndex: 9999,
+		deferRequestBy: 500
+	});});
+	</script>
+
+	<!--[if lt IE 9]><script src="/media/jui/js/html5.js"></script><![endif]-->
+
+		<!-- Bootstrap (latest) Grid Styles Only -->
+	<style>html{font-family:sans-serif;-ms-text-size-adjust:100%;-webkit-text-size-adjust:100%}body{margin:0}article,aside,details,figcaption,figure,footer,header,hgroup,main,menu,nav,section,summary{display:block}audio,canvas,progress,video{display:inline-block;vertical-align:baseline}audio:not([controls]){display:none;height:0}[hidden],template{display:none}a{background-color:transparent}a:active,a:hover{outline:0}abbr[title]{border-bottom:1px dotted}b,strong{font-weight:bold}dfn{font-style:italic}h1{font-size:2em;margin:0.67em 0}mark{background:#ff0;color:#000}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sup{top:-0.5em}sub{bottom:-0.25em}img{border:0}svg:not(:root){overflow:hidden}figure{margin:1em 40px}hr{-webkit-box-sizing:content-box;-moz-box-sizing:content-box;box-sizing:content-box;height:0}pre{overflow:auto}code,kbd,pre,samp{font-family:monospace, monospace;font-size:1em}button,input,optgroup,select,textarea{color:inherit;font:inherit;margin:0}button{overflow:visible}button,select{text-transform:none}button,html input[type="button"],input[type="reset"],input[type="submit"]{-webkit-appearance:button;cursor:pointer}button[disabled],html input[disabled]{cursor:default}button::-moz-focus-inner,input::-moz-focus-inner{border:0;padding:0}input{line-height:normal}input[type="checkbox"],input[type="radio"]{-webkit-box-sizing:border-box;-moz-box-sizing:border-box;box-sizing:border-box;padding:0}input[type="number"]::-webkit-inner-spin-button,input[type="number"]::-webkit-outer-spin-button{height:auto}input[type="search"]{-webkit-appearance:textfield;-webkit-box-sizing:content-box;-moz-box-sizing:content-box;box-sizing:content-box}input[type="search"]::-webkit-search-cancel-button,input[type="search"]::-webkit-search-decoration{-webkit-appearance:none}fieldset{border:1px solid #c0c0c0;margin:0 2px;padding:0.35em 0.625em 0.75em}legend{border:0;padding:0}textarea{overflow:auto}optgroup{font-weight:bold}table{border-collapse:collapse;border-spacing:0}td,th{padding:0}*{-webkit-box-sizing:border-box;-moz-box-sizing:border-box;box-sizing:border-box}*:before,*:after{-webkit-box-sizing:border-box;-moz-box-sizing:border-box;box-sizing:border-box}html{font-size:10px;-webkit-tap-highlight-color:rgba(0,0,0,0)}body{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:14px;line-height:1.42857143;color:#333;background-color:#fff}input,button,select,textarea{font-family:inherit;font-size:inherit;line-height:inherit}a{color:#337ab7;text-decoration:none}a:hover,a:focus{color:#23527c;text-decoration:underline}a:focus{outline:5px auto -webkit-focus-ring-color;outline-offset:-2px}figure{margin:0}img{vertical-align:middle}.img-responsive{display:block;max-width:100%;height:auto}.img-rounded{border-radius:6px}.img-thumbnail{padding:4px;line-height:1.42857143;background-color:#fff;border:1px solid #ddd;border-radius:4px;-webkit-transition:all .2s ease-in-out;-o-transition:all .2s ease-in-out;transition:all .2s ease-in-out;display:inline-block;max-width:100%;height:auto}.img-circle{border-radius:50%}hr{margin-top:20px;margin-bottom:20px;border:0;border-top:1px solid #eee}.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0, 0, 0, 0);border:0}.sr-only-focusable:active,.sr-only-focusable:focus{position:static;width:auto;height:auto;margin:0;overflow:visible;clip:auto}[role="button"]{cursor:pointer}.container{margin-right:auto;margin-left:auto;padding-left:15px;padding-right:15px}@media (min-width:768px){.container{width:750px}}@media (min-width:992px){.container{width:970px}}@media (min-width:1200px){.container{width:1170px}}.container-fluid{margin-right:auto;margin-left:auto;padding-left:15px;padding-right:15px}.row{margin-left:-15px;margin-right:-15px}.col-xs-1, .col-sm-1, .col-md-1, .col-lg-1, .col-xs-2, .col-sm-2, .col-md-2, .col-lg-2, .col-xs-3, .col-sm-3, .col-md-3, .col-lg-3, .col-xs-4, .col-sm-4, .col-md-4, .col-lg-4, .col-xs-5, .col-sm-5, .col-md-5, .col-lg-5, .col-xs-6, .col-sm-6, .col-md-6, .col-lg-6, .col-xs-7, .col-sm-7, .col-md-7, .col-lg-7, .col-xs-8, .col-sm-8, .col-md-8, .col-lg-8, .col-xs-9, .col-sm-9, .col-md-9, .col-lg-9, .col-xs-10, .col-sm-10, .col-md-10, .col-lg-10, .col-xs-11, .col-sm-11, .col-md-11, .col-lg-11, .col-xs-12, .col-sm-12, .col-md-12, .col-lg-12{position:relative;min-height:1px;padding-left:15px;padding-right:15px}.col-xs-1, .col-xs-2, .col-xs-3, .col-xs-4, .col-xs-5, .col-xs-6, .col-xs-7, .col-xs-8, .col-xs-9, .col-xs-10, .col-xs-11, .col-xs-12{float:left}.col-xs-12{width:100%}.col-xs-11{width:91.66666667%}.col-xs-10{width:83.33333333%}.col-xs-9{width:75%}.col-xs-8{width:66.66666667%}.col-xs-7{width:58.33333333%}.col-xs-6{width:50%}.col-xs-5{width:41.66666667%}.col-xs-4{width:33.33333333%}.col-xs-3{width:25%}.col-xs-2{width:16.66666667%}.col-xs-1{width:8.33333333%}.col-xs-pull-12{right:100%}.col-xs-pull-11{right:91.66666667%}.col-xs-pull-10{right:83.33333333%}.col-xs-pull-9{right:75%}.col-xs-pull-8{right:66.66666667%}.col-xs-pull-7{right:58.33333333%}.col-xs-pull-6{right:50%}.col-xs-pull-5{right:41.66666667%}.col-xs-pull-4{right:33.33333333%}.col-xs-pull-3{right:25%}.col-xs-pull-2{right:16.66666667%}.col-xs-pull-1{right:8.33333333%}.col-xs-pull-0{right:auto}.col-xs-push-12{left:100%}.col-xs-push-11{left:91.66666667%}.col-xs-push-10{left:83.33333333%}.col-xs-push-9{left:75%}.col-xs-push-8{left:66.66666667%}.col-xs-push-7{left:58.33333333%}.col-xs-push-6{left:50%}.col-xs-push-5{left:41.66666667%}.col-xs-push-4{left:33.33333333%}.col-xs-push-3{left:25%}.col-xs-push-2{left:16.66666667%}.col-xs-push-1{left:8.33333333%}.col-xs-push-0{left:auto}.col-xs-offset-12{margin-left:100%}.col-xs-offset-11{margin-left:91.66666667%}.col-xs-offset-10{margin-left:83.33333333%}.col-xs-offset-9{margin-left:75%}.col-xs-offset-8{margin-left:66.66666667%}.col-xs-offset-7{margin-left:58.33333333%}.col-xs-offset-6{margin-left:50%}.col-xs-offset-5{margin-left:41.66666667%}.col-xs-offset-4{margin-left:33.33333333%}.col-xs-offset-3{margin-left:25%}.col-xs-offset-2{margin-left:16.66666667%}.col-xs-offset-1{margin-left:8.33333333%}.col-xs-offset-0{margin-left:0}@media (min-width:768px){.col-sm-1, .col-sm-2, .col-sm-3, .col-sm-4, .col-sm-5, .col-sm-6, .col-sm-7, .col-sm-8, .col-sm-9, .col-sm-10, .col-sm-11, .col-sm-12{float:left}.col-sm-12{width:100%}.col-sm-11{width:91.66666667%}.col-sm-10{width:83.33333333%}.col-sm-9{width:75%}.col-sm-8{width:66.66666667%}.col-sm-7{width:58.33333333%}.col-sm-6{width:50%}.col-sm-5{width:41.66666667%}.col-sm-4{width:33.33333333%}.col-sm-3{width:25%}.col-sm-2{width:16.66666667%}.col-sm-1{width:8.33333333%}.col-sm-pull-12{right:100%}.col-sm-pull-11{right:91.66666667%}.col-sm-pull-10{right:83.33333333%}.col-sm-pull-9{right:75%}.col-sm-pull-8{right:66.66666667%}.col-sm-pull-7{right:58.33333333%}.col-sm-pull-6{right:50%}.col-sm-pull-5{right:41.66666667%}.col-sm-pull-4{right:33.33333333%}.col-sm-pull-3{right:25%}.col-sm-pull-2{right:16.66666667%}.col-sm-pull-1{right:8.33333333%}.col-sm-pull-0{right:auto}.col-sm-push-12{left:100%}.col-sm-push-11{left:91.66666667%}.col-sm-push-10{left:83.33333333%}.col-sm-push-9{left:75%}.col-sm-push-8{left:66.66666667%}.col-sm-push-7{left:58.33333333%}.col-sm-push-6{left:50%}.col-sm-push-5{left:41.66666667%}.col-sm-push-4{left:33.33333333%}.col-sm-push-3{left:25%}.col-sm-push-2{left:16.66666667%}.col-sm-push-1{left:8.33333333%}.col-sm-push-0{left:auto}.col-sm-offset-12{margin-left:100%}.col-sm-offset-11{margin-left:91.66666667%}.col-sm-offset-10{margin-left:83.33333333%}.col-sm-offset-9{margin-left:75%}.col-sm-offset-8{margin-left:66.66666667%}.col-sm-offset-7{margin-left:58.33333333%}.col-sm-offset-6{margin-left:50%}.col-sm-offset-5{margin-left:41.66666667%}.col-sm-offset-4{margin-left:33.33333333%}.col-sm-offset-3{margin-left:25%}.col-sm-offset-2{margin-left:16.66666667%}.col-sm-offset-1{margin-left:8.33333333%}.col-sm-offset-0{margin-left:0}}@media (min-width:992px){.col-md-1, .col-md-2, .col-md-3, .col-md-4, .col-md-5, .col-md-6, .col-md-7, .col-md-8, .col-md-9, .col-md-10, .col-md-11, .col-md-12{float:left}.col-md-12{width:100%}.col-md-11{width:91.66666667%}.col-md-10{width:83.33333333%}.col-md-9{width:75%}.col-md-8{width:66.66666667%}.col-md-7{width:58.33333333%}.col-md-6{width:50%}.col-md-5{width:41.66666667%}.col-md-4{width:33.33333333%}.col-md-3{width:25%}.col-md-2{width:16.66666667%}.col-md-1{width:8.33333333%}.col-md-pull-12{right:100%}.col-md-pull-11{right:91.66666667%}.col-md-pull-10{right:83.33333333%}.col-md-pull-9{right:75%}.col-md-pull-8{right:66.66666667%}.col-md-pull-7{right:58.33333333%}.col-md-pull-6{right:50%}.col-md-pull-5{right:41.66666667%}.col-md-pull-4{right:33.33333333%}.col-md-pull-3{right:25%}.col-md-pull-2{right:16.66666667%}.col-md-pull-1{right:8.33333333%}.col-md-pull-0{right:auto}.col-md-push-12{left:100%}.col-md-push-11{left:91.66666667%}.col-md-push-10{left:83.33333333%}.col-md-push-9{left:75%}.col-md-push-8{left:66.66666667%}.col-md-push-7{left:58.33333333%}.col-md-push-6{left:50%}.col-md-push-5{left:41.66666667%}.col-md-push-4{left:33.33333333%}.col-md-push-3{left:25%}.col-md-push-2{left:16.66666667%}.col-md-push-1{left:8.33333333%}.col-md-push-0{left:auto}.col-md-offset-12{margin-left:100%}.col-md-offset-11{margin-left:91.66666667%}.col-md-offset-10{margin-left:83.33333333%}.col-md-offset-9{margin-left:75%}.col-md-offset-8{margin-left:66.66666667%}.col-md-offset-7{margin-left:58.33333333%}.col-md-offset-6{margin-left:50%}.col-md-offset-5{margin-left:41.66666667%}.col-md-offset-4{margin-left:33.33333333%}.col-md-offset-3{margin-left:25%}.col-md-offset-2{margin-left:16.66666667%}.col-md-offset-1{margin-left:8.33333333%}.col-md-offset-0{margin-left:0}}@media (min-width:1200px){.col-lg-1, .col-lg-2, .col-lg-3, .col-lg-4, .col-lg-5, .col-lg-6, .col-lg-7, .col-lg-8, .col-lg-9, .col-lg-10, .col-lg-11, .col-lg-12{float:left}.col-lg-12{width:100%}.col-lg-11{width:91.66666667%}.col-lg-10{width:83.33333333%}.col-lg-9{width:75%}.col-lg-8{width:66.66666667%}.col-lg-7{width:58.33333333%}.col-lg-6{width:50%}.col-lg-5{width:41.66666667%}.col-lg-4{width:33.33333333%}.col-lg-3{width:25%}.col-lg-2{width:16.66666667%}.col-lg-1{width:8.33333333%}.col-lg-pull-12{right:100%}.col-lg-pull-11{right:91.66666667%}.col-lg-pull-10{right:83.33333333%}.col-lg-pull-9{right:75%}.col-lg-pull-8{right:66.66666667%}.col-lg-pull-7{right:58.33333333%}.col-lg-pull-6{right:50%}.col-lg-pull-5{right:41.66666667%}.col-lg-pull-4{right:33.33333333%}.col-lg-pull-3{right:25%}.col-lg-pull-2{right:16.66666667%}.col-lg-pull-1{right:8.33333333%}.col-lg-pull-0{right:auto}.col-lg-push-12{left:100%}.col-lg-push-11{left:91.66666667%}.col-lg-push-10{left:83.33333333%}.col-lg-push-9{left:75%}.col-lg-push-8{left:66.66666667%}.col-lg-push-7{left:58.33333333%}.col-lg-push-6{left:50%}.col-lg-push-5{left:41.66666667%}.col-lg-push-4{left:33.33333333%}.col-lg-push-3{left:25%}.col-lg-push-2{left:16.66666667%}.col-lg-push-1{left:8.33333333%}.col-lg-push-0{left:auto}.col-lg-offset-12{margin-left:100%}.col-lg-offset-11{margin-left:91.66666667%}.col-lg-offset-10{margin-left:83.33333333%}.col-lg-offset-9{margin-left:75%}.col-lg-offset-8{margin-left:66.66666667%}.col-lg-offset-7{margin-left:58.33333333%}.col-lg-offset-6{margin-left:50%}.col-lg-offset-5{margin-left:41.66666667%}.col-lg-offset-4{margin-left:33.33333333%}.col-lg-offset-3{margin-left:25%}.col-lg-offset-2{margin-left:16.66666667%}.col-lg-offset-1{margin-left:8.33333333%}.col-lg-offset-0{margin-left:0}}.clearfix:before,.clearfix:after,.container:before,.container:after,.container-fluid:before,.container-fluid:after,.row:before,.row:after{content:" ";display:table}.clearfix:after,.container:after,.container-fluid:after,.row:after{clear:both}.center-block{display:block;margin-left:auto;margin-right:auto}.pull-right{float:right !important}.pull-left{float:left !important}.hide{display:none !important}.show{display:block !important}.invisible{visibility:hidden}.text-hide{font:0/0 a;color:transparent;text-shadow:none;background-color:transparent;border:0}.hidden{display:none !important}.affix{position:fixed}@-ms-viewport{width:device-width}.visible-xs,.visible-sm,.visible-md,.visible-lg{display:none !important}.visible-xs-block,.visible-xs-inline,.visible-xs-inline-block,.visible-sm-block,.visible-sm-inline,.visible-sm-inline-block,.visible-md-block,.visible-md-inline,.visible-md-inline-block,.visible-lg-block,.visible-lg-inline,.visible-lg-inline-block{display:none !important}@media (max-width:767px){.visible-xs{display:block !important}table.visible-xs{display:table !important}tr.visible-xs{display:table-row !important}th.visible-xs,td.visible-xs{display:table-cell !important}}@media (max-width:767px){.visible-xs-block{display:block !important}}@media (max-width:767px){.visible-xs-inline{display:inline !important}}@media (max-width:767px){.visible-xs-inline-block{display:inline-block !important}}@media (min-width:768px) and (max-width:991px){.visible-sm{display:block !important}table.visible-sm{display:table !important}tr.visible-sm{display:table-row !important}th.visible-sm,td.visible-sm{display:table-cell !important}}@media (min-width:768px) and (max-width:991px){.visible-sm-block{display:block !important}}@media (min-width:768px) and (max-width:991px){.visible-sm-inline{display:inline !important}}@media (min-width:768px) and (max-width:991px){.visible-sm-inline-block{display:inline-block !important}}@media (min-width:992px) and (max-width:1199px){.visible-md{display:block !important}table.visible-md{display:table !important}tr.visible-md{display:table-row !important}th.visible-md,td.visible-md{display:table-cell !important}}@media (min-width:992px) and (max-width:1199px){.visible-md-block{display:block !important}}@media (min-width:992px) and (max-width:1199px){.visible-md-inline{display:inline !important}}@media (min-width:992px) and (max-width:1199px){.visible-md-inline-block{display:inline-block !important}}@media (min-width:1200px){.visible-lg{display:block !important}table.visible-lg{display:table !important}tr.visible-lg{display:table-row !important}th.visible-lg,td.visible-lg{display:table-cell !important}}@media (min-width:1200px){.visible-lg-block{display:block !important}}@media (min-width:1200px){.visible-lg-inline{display:inline !important}}@media (min-width:1200px){.visible-lg-inline-block{display:inline-block !important}}@media (max-width:767px){.hidden-xs{display:none !important}}@media (min-width:768px) and (max-width:991px){.hidden-sm{display:none !important}}@media (min-width:992px) and (max-width:1199px){.hidden-md{display:none !important}}@media (min-width:1200px){.hidden-lg{display:none !important}}.visible-print{display:none !important}@media print{.visible-print{display:block !important}table.visible-print{display:table !important}tr.visible-print{display:table-row !important}th.visible-print,td.visible-print{display:table-cell !important}}.visible-print-block{display:none !important}@media print{.visible-print-block{display:block !important}}.visible-print-inline{display:none !important}@media print{.visible-print-inline{display:inline !important}}.visible-print-inline-block{display:none !important}@media print{.visible-print-inline-block{display:inline-block !important}}@media print{.hidden-print{display:none !important}}</style>
+
+	<!-- Header CSS (first screen styles from header.min.css) - inserted in the build of the project -->
+	<style>#header .info-wrap .box,#header .info-wrap a,#header .lang-wrap ul li,#header .logo-wrap,#header .title-wrap{display:inline-block}#header .lang-wrap,#header .social ul,.box-wrap p{text-align:right}#header .lang-wrap ul li a,#nav ul.menu li a,h3{text-transform:uppercase}::-webkit-input-placeholder{color:#666;opacity:1}:-moz-placeholder{color:#666;opacity:1}::-moz-placeholder{color:#666;opacity:1}:-ms-input-placeholder{color:#666;opacity:1}body input:focus:required:invalid,body input:required:valid,body textarea:focus:required:invalid,body textarea:required:valid{color:#666}body{font-size:1.5em;min-width:320px;position:relative;line-height:1.6;font-family:OpenSansRegular,sans-serif;overflow-x:hidden;background-image:url(../templates/gncmsk/img/bg.png)}h2,h3{font-family:OpenSansBold,sans-serif}a{color:#222}a:hover{color:#00b7c6;text-decoration:none}h2{font-size:1.75em}h3{font-size:1.5em}ul{list-style-type:none;margin:0;padding:0}.img-wrap img{width:100%}.white{background-color:#fff;margin:0 15px}#header .info-wrap{font-size:14px;text-align:right}#header .info-wrap ul li{display:inline-block;margin:0 5px}#header .info-wrap .small{font-size:.75em}#header .info-wrap .normal{font-size:.875em}#header .info-wrap .large{font-size:1em}#header .info-wrap .box{padding:0 15px;vertical-align:bottom}#header .social{font-size:1.125em}#header .social ul a{color:#222}#header .social ul a:hover{color:#00b7c6}#header .white{border-top:8px solid #00b7c6;background-image:url(../templates/gncmsk/img/uzor-top.png);background-repeat:no-repeat;background-position:center top;padding-bottom:30px}#header .logo-wrap{width:85px;margin-top:35px}#header .title-wrap{width:79%;vertical-align:middle;padding-left:15px}#header .title-wrap h2{line-height:1em;margin:0;font-size: 1.65em;}#header .lang-wrap ul li a{display:block;margin:0 5px;font-size:.75em}#header .lang-wrap ul li.lang-active a{font-weight:700;color:#00b7c6}#header .search-wrap{display:block;width:100%;clear:both;position:relative;padding-top:15px}#header .search-wrap input{padding:5px 0 5px 15px}#header .search-wrap input[type=text]{width:100%;border:none;background-color:#eee}#header .search-wrap input[type=submit]{position:absolute;bottom:0;right:0;padding:5px;width:55px;border:none}#header .search-wrap input[type=submit]:hover{background-color:#00b7c6;color:#fff}.box-wrap{display:inline-block;margin-top:15px;float:right}.box-wrap p{display:block;margin:0}.box-wrap .phone{font-size:1em;line-height:1em;font-weight: normal;}.box-wrap p{font-family:OpenSansBold,sans-serif}.box-wrap .phone span{font-size:.625em}.box-wrap.cell{margin-right:15px;float:left}.box-wrap.cell .phone{color:#00b7c6}#nav ul.menu{text-align:center;background-color:#00b7c6;-webkit-box-shadow:inset 0 -6px 0 #008893;box-shadow:inset 0 -6px 0 #008893}#nav ul.menu li a:hover,#nav ul.menu li.active{background-color:#00cfe0}#nav ul.menu li{display:inline-block;position:relative}#nav ul.menu li a{display:block;padding:15px 8px;color:#fff;font-size:.875em;-webkit-transition:all .5s ease;transition:all .5s ease}#nav ul.menu li:hover ul{display:block}#nav ul.menu li.active{-webkit-box-shadow:inset 0 -6px 0 #009fad;box-shadow:inset 0 -6px 0 #009fad}#nav ul.menu li ul{display:none;position:absolute;top:100%;width:300px;z-index:19;background-color:#fff;-webkit-transition:all .5s ease;transition:all .5s ease}#nav ul.menu li ul li{display:block;text-align:left;margin:0}#nav ul.menu li ul li a{display:block;padding:10px;color:#222}#nav ul.menu li ul li a:hover{color:#fff}#slider .items .item{position:relative}#slider .items .item .content-wrap{position:absolute;background-color:rgba(255,255,255,.9);padding:15px;width:50%;right:15px;bottom:15px}#slider .items .item .content-wrap h4{text-transform:uppercase;margin:0}.social-wrap ul{text-align:left}.social-wrap ul li{display:inline-block}.social-wrap ul li a{color:#fff;font-size:1.5em;margin:0 5px}
+	</style>
+
+	<!-- Load CSS, CSS Localstorage & WebFonts Main Function -->
+	<script>!function(e){"use strict";function t(e,t,n){e.addEventListener?e.addEventListener(t,n,!1):e.attachEvent&&e.attachEvent("on"+t,n)};function n(t,n){return e.localStorage&&localStorage[t+"_content"]&&localStorage[t+"_file"]===n};function a(t,a){if(e.localStorage&&e.XMLHttpRequest)n(t,a)?o(localStorage[t+"_content"]):l(t,a);else{var s=r.createElement("link");s.href=a,s.id=t,s.rel="stylesheet",s.type="text/css",r.getElementsByTagName("head")[0].appendChild(s),r.cookie=t}}function l(e,t){var n=new XMLHttpRequest;n.open("GET.html",t,!0),n.onreadystatechange=function(){4===n.readyState&&200===n.status&&(o(n.responseText),localStorage[e+"_content"]=n.responseText,localStorage[e+"_file"]=t)},n.send()}function o(e){var t=r.createElement("style");t.setAttribute("type","text/css"),r.getElementsByTagName("head")[0].appendChild(t),t.styleSheet?t.styleSheet.cssText=e:t.innerHTML=e}var r=e.document;e.loadCSS=function(e,t,n){var a,l=r.createElement("link");if(t)a=t;else{var o;o=r.querySelectorAll?r.querySelectorAll("style,link[rel=stylesheet],script"):(r.body||r.getElementsByTagName("head")[0]).childNodes,a=o[o.length-1]}var s=r.styleSheets;l.rel="stylesheet",l.href=e,l.media="only x",a.parentNode.insertBefore(l,t?a:a.nextSibling);var c=function(e){for(var t=l.href,n=s.length;n--;)if(s[n].href===t)return e();setTimeout(function(){c(e)})};return l.onloadcssdefined=c,c(function(){l.media=n||"all"}),l},e.loadLocalStorageCSS=function(l,o){n(l,o)||r.cookie.indexOf(l)>-1?a(l,o):t(e,"load",function(){a(l,o)})}}(this);</script>
+
+	<!-- Load Fonts CSS Start -->
+	<script>
+		loadCSS( "../templates/gncmsk/css/fonts.min.css", false, "all" ); // Loading fonts, if the site is located in a subfolder
+		// loadLocalStorageCSS( "webfonts", "/templates/gncmsk/css/fonts.min.css" ); // Loading fonts, if the site is at the root
+	</script>
+	<!-- Load Fonts CSS End -->
+
+	<!-- Load Custom CSS Start -->
+	
+	<script>loadCSS( "../templates/gncmsk/css/main.min.css", false, "all" );</script>
+	<script>loadCSS( "../templates/gncmsk/css/font-awesome.min.css", false, "all" );</script>
+	<!-- Load Custom CSS End -->
+
+	<!-- Load Custom CSS Compiled without JS Start -->
+	<noscript>
+		<link rel="stylesheet" href="../templates/gncmsk/css/fonts.min.css">
+		<link rel="stylesheet" href="../templates/gncmsk/css/main.min.css">
+		<link rel="stylesheet" href="../templates/gncmsk/css/font-awesome.min.css">
+	</noscript>
+	<!-- Load Custom CSS Compiled without JS End -->
+
+	<link rel="stylesheet" href="../templates/gncmsk/css/main.min.css">
+
+	<!-- Custom Browsers Color Start -->
+	<!-- Chrome, Firefox OS and Opera -->
+	<meta name="theme-color" content="#000">
+	<!-- Windows Phone -->
+	<meta name="msapplication-navbutton-color" content="#000">
+	<!-- iOS Safari -->
+	<meta name="apple-mobile-web-app-status-bar-style" content="#000">
+	<!-- Custom Browsers Color End -->
+
+</head>
+<body>
+	<!-- Body -->
+	<div id="mmenu"></div>
+	<div id="mmenu-btn"><a href="#mmenu"><i class="fa fa-bars"></i></a></div>
+	<div id="header">
+		<div class="container">
+			<div class="row">
+			<div class="white clearfix">
+				<div class="col-md-5">
+					<div class="logo-wrap">
+						<div class="img-wrap">
+							<img src="../images/logo-cpz.png" alt=" ЦЕНТР ПСИХИЧЕСКОГО ЗДОРОВЬЯ" />						</div>
+					</div>
+					<div class="title-wrap">
+													<span>Официальный интернет-ресурс</span>							<a class="brand pull-left" href="https://cpzalmaty.kz/">
+								<h2>ЦЕНТР ПСИХИЧЕСКОГО ЗДОРОВЬЯ</h2>							</a>
+											</div>
+				</div>
+				<div class="col-md-7">
+					<div class="info-wrap">
+						<div class="box">
+							<a href="https://cpzalmaty.kz/?template=accessibility">Версия для слабовидящих</a>
+						</div>
+						<div class="box">
+							<ul>
+								<li class="small"><a href="#">A</a></li>
+								<li class="normal"><a href="#">A</a></li>
+								<li class="large"><a href="#">A</a></li>
+							</ul>
+						</div>
+						<div class="box social">
+							<ul>
+								<li><a href="#"><i class="fa fa-twitter"></i></a></li>
+								<li><a href="#"><i class="fa fa-facebook"></i></a></li>
+								<li><a href="#"><i class="fa fa-vk"></i></a></li>
+							</ul>
+						</div>
+						<div class="lang-wrap box">
+							<div class="mod-languages">
+
+	<ul class="lang-inline" dir="ltr">
+						<li>
+			<a href="https://cpzalmaty.kz/ru/">
+							Русский						</a>
+			</li>
+											<li class="lang-active">
+			<a href="zha-aly-tar4c62.html?start=80">
+							Қазақша						</a>
+			</li>
+				</ul>
+
+</div>
+
+						</div>
+					</div>
+					<div class="box-wrap cell">
+						<p>Call center</p>
+						<div class="phone"><i class="fa fa-headphones"></i> 3000-103</div>
+						<div class="phone">ЕКЦ <i class="fa fa-headphones"></i>14-14</div>
+					</div>
+					<div class="box-wrap cell">
+						<p>Республиканский</p>
+						<div class="phone"><i class="fa fa-headphones"></i> 3580</div>
+					</div>  
+					<div class="box-wrap">
+						<p>Телефон доверия</p>
+						<div class="phone"><i class="fa fa-phone"></i> Психиатрическая служба<span>+7 727</span> 376-56-60</div>
+						<div class="phone"><i class="fa fa-phone"></i> Наркологическая служба<span>+7 727</span> 382-34-62</div>
+						<div class="phone"><i class="fa fa-at"></i> <a href="mailto:cpz.sekr@gmail.com">cpz.sekr@gmail.com</a></div>
+						<div class="phone"><i class="fa fa-phone"></i> Телефон доверия <b style="font-size: 22px; color: #018893;">13-03</b></div>
+						<div class="phone"><i class="fa fa-phone"></i> Телефон доверия <b style="font-size: 22px; color: #018893;">8 708 983 28 63</b></div>
+                        <div class="phone"><i class="fa fa-phone"></i> Поликлиника детского отделения <b style="font-size: 22px; color: #018893;">8 747 496 64 20</b></div>
+					</div>
+					<div class="search-wrap">
+						
+<div class="finder">
+	<form id="mod-finder-searchform210" action="https://cpzalmaty.kz/kz/component/finder/search" method="get" class="form-search" role="search">
+		<label for="mod-finder-searchword210" class="element-invisible finder"> </label><input type="text" name="q" id="mod-finder-searchword210" class="search-query input-medium" size="25" value="" placeholder="Текст для поиска..."/>
+						<input type="hidden" name="Itemid" value="180" />	</form>
+</div>
+
+					</div>
+				</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div id="nav">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+											<ul class="nav menu mod-list">
+<li class="item-108 default"><a href="index.html" >Бастапқы</a></li><li class="item-121 deeper parent"><a href="2014-06-18-07-03-14.html" >Орталық туралы</a><ul class="nav-child unstyled small"><li class="item-254"><a href="2014-06-18-07-03-14/2015-04-09-00-40-54.html" >Мақсаттары мен міндеттері</a></li><li class="item-123"><a href="2014-06-18-07-03-14/2014-06-18-08-01-15.html" >Әкімшілік</a></li><li class="item-256"><a href="2014-06-18-07-03-14/2015-04-09-00-42-59.html" >Бізбен байланыс</a></li><li class="item-257"><a href="2014-06-18-07-03-14/2015-04-09-00-43-59.html" >НҚА</a></li><li class="item-460"><a href="2014-06-18-07-03-14/zhar-y.html" >Жарғы</a></li><li class="item-478"><a href="2014-06-18-07-03-14/ba-ylau-ke-esi.html" >Бақылау кеңесі</a></li></ul></li><li class="item-258 deeper parent"><a href="2015-04-09-00-45-14.html" >Қонақ</a><ul class="nav-child unstyled small"><li class="item-474"><a href="2015-04-09-00-45-14/kktmk.html" >ККТМК</a></li><li class="item-476"><a href="https://fms.kz/kz/" >МӘМС</a></li><li class="item-259 deeper parent"><a href="2015-04-09-00-45-14/2015-04-09-00-45-41.html" >Сұрақ-жауап</a><ul class="nav-child unstyled small"><li class="item-260"><a href="2015-04-09-00-45-14/2015-04-09-00-45-41/2015-04-09-00-47-08.html" >Жолданымдар</a></li></ul></li><li class="item-261"><a href="2015-04-09-00-45-14/2015-04-09-00-47-44.html" >Өмірбаяны</a></li><li class="item-383"><a href="2015-04-09-00-45-14/2015-04-09-00-47-45.html" >Жиі қойылатын сұрақтар</a></li><li class="item-472"><a href="2015-04-09-00-45-14/densauly-sa-tau-salasynda-y-patsientterdi-y-tary-men-mindetteri.html" >Денсаулық сақтау саласындағы пациенттердің құқықтары мен міндеттері</a></li><li class="item-475"><a href="https://adilet.zan.kz/kaz/docs/V2100023885" >Дәрілік заттар мен медициналық бұйымдардың тізбесі</a></li><li class="item-477"><a href="2015-04-09-00-45-14/ishki-audit-zhane-nau-astardy-oldau-yzymeti.html" >Ішкі аудит жане науқастарды қолдау қызыметі</a></li></ul></li><li class="item-262 deeper parent"><a href="2015-04-09-00-48-56.html" >Мемлекеттік рәміздер</a><ul class="nav-child unstyled small"><li class="item-263"><a href="2015-04-09-00-48-56/2015-04-09-00-49-37.html" >Мемлекеттік Ту</a></li><li class="item-264"><a href="2015-04-09-00-48-56/2015-04-09-00-50-37.html" >Мемлекеттік Елтаңба</a></li><li class="item-265"><a href="2015-04-09-00-48-56/2015-04-09-00-51-03.html" >Мемлекеттік Әнұран</a></li></ul></li><li class="item-266 deeper parent"><a href="2015-04-09-00-52-35.html" >Мемлекеттік Қызметтер</a><ul class="nav-child unstyled small"><li class="item-267"><a href="2015-04-09-00-52-35/2015-04-09-00-55-18.html" >Мемлекеттік қызметтердің тізбесі</a></li><li class="item-268"><a href="2015-04-09-00-52-35/2015-04-09-00-56-08.html" >Мемлекеттік қызмет көрсету стандарттары</a></li><li class="item-269"><a href="2015-04-09-00-52-35/2015-04-09-00-56-49.html" >Мемлекеттік қызмет көрсетудің регламенттері</a></li><li class="item-468"><a href="2015-04-09-00-52-35/memlekettik-yzymetter-bojynsha-esep.html" >Мемлекеттік қызыметтер бойынша есеп.</a></li></ul></li><li class="item-293 deeper parent"><a href="pajdaly-siltemeler.html" >Пайдалы сілтемелер</a><ul class="nav-child unstyled small"><li class="item-446"><a href="pajdaly-siltemeler/ortaly-tarikhy.html" >Орталық тарихы</a></li><li class="item-447"><a href="pajdaly-siltemeler/direktor-blogy.html" >Директор блогы</a></li><li class="item-448"><a href="pajdaly-siltemeler/biografiya-direktora.html" >Биография Директора</a></li><li class="item-449"><a href="pajdaly-siltemeler/besplatnye-i-lgotnye-lekarstva.html" >Бесплатные и льготные лекарства</a></li><li class="item-450"><a href="pajdaly-siltemeler/garantirovannyj-ob-em-meditsinskoj-pomoshchi.html" >Гарантированный объем медицинской помощи</a></li><li class="item-451"><a href="pajdaly-siltemeler/finansovaya-otchetnost.html" >Финансовая отчетность.</a></li></ul></li><li class="item-436"><a href="bajlanystar.html" >Байланыстар</a></li></ul>
+
+									</div>
+			</div>
+		</div>
+	</div>
+	
+	<div id="section-1">
+		<div class="container">
+			<div class="row">
+				<div class="white clearfix">
+
+					
+
+<div class="custom"  >
+	<div class="item">
+<div class="img-wrap"><a href="https://adilet.zan.kz/kaz/docs/P2100000725"> <img src="../images/gos-site/1.jpg" alt="1" /> </a></div>
+ҚР Мемлекеттік рәміздері</div>
+<div class="item">
+<div class="img-wrap"><a href="http://www.akorda.kz/ru/addresses"> <img src="../images/gos-site/Tokaev-president.jpg" alt="Tokaev president" /> </a></div>
+ҚР Президентінің Жолдауы</div>
+<div class="item">
+<div class="img-wrap"><a href="http://akorda.kz/"> <img src="../images/gos-site/3.jpg" alt="" /> </a></div>
+ҚР Президентінің Ресми сайты</div>
+<div class="item">
+<div class="img-wrap"><a href="http://strategy2050.kz/"> <img src="../images/gos-site/4.jpg" alt="" /> </a></div>
+Қазақстан-2050 Мәңгілік Ел</div>
+<div class="item">
+<div class="img-wrap"><a href="https://adilet.zan.kz/kaz/docs/P2100000725"> <img src="../images/gos-site/Screenshot_2023-06-08_124747.png" alt="Screenshot 2023 06 08 124747" width="269" height="155" /></a></div>
+</div></div>
+
+
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div id="content">
+		<div class="container">
+			<div class="row">
+				<div class="white clearfix">
+										<div class="col-xs-3">
+								<div class="moduletable left-menu">
+						<ul class="nav menu mod-list">
+<li class="item-271 deeper parent"><a href="2015-04-09-00-59-32.html" >Мемлекеттік сатып алу</a><ul class="nav-child unstyled small"><li class="item-374"><a href="2015-04-09-00-59-32/protokoldar.html" >Протоколдар</a></li><li class="item-375"><a href="2015-04-09-00-59-32/khabarlandyru.html" >Хабарландыру</a></li><li class="item-455"><a href="2015-04-09-00-59-32/khabarlandyru-2.html" >2018 Сатып алу жоспары</a></li></ul></li><li class="item-180 current active"><a href="zha-aly-tar.html" >Жаңалықтар</a></li><li class="item-272"><a href="2015-04-09-01-00-36.html" >Ақылы қызметтеріміз</a></li><li class="item-273"><a href="2015-04-09-01-01-08.html" >Галерея</a></li><li class="item-274"><a href="2015-04-09-01-01-36.html" >Пайдалы ақпарат</a></li><li class="item-289"><a href="khabarlama.html" >Хабарлама</a></li><li class="item-294"><a href="salauatty-mir-saltyn-nasikhatta.html" >Салауатты өмір салтын насихаттау</a></li><li class="item-291"><a href="at-ar-an-zh-mysy-turaly-esep-beru.html" >Қаржылық есеп беру.</a></li><li class="item-385"><a href="leumettik-meditsinaly-sa-tandyru-ory.html" >Әлеуметтік медициналық сақтандыру қоры</a></li><li class="item-386"><a href="bos-oryndar.html" >Бос орындар</a></li><li class="item-387 deeper parent"><a href="zhurnaldar.html" >Журналдар</a><ul class="nav-child unstyled small"><li class="item-388"><a href="zhurnaldar/zhurnal-voprosy-narkologi-kazakhstana.html" >Журнал &quot;Вопросы наркологи Казахстана&quot; </a></li></ul></li></ul>
+		</div>
+			<div class="moduletable">
+						
+
+<div class="custom"  >
+	<p><a href="http://almatydensaulyk.kz/"><img src="../images/uzalmaty.png" alt="uzalmaty" width="213" height="199" /></a></p>
+<p>&nbsp;</p>
+<p><a href="../../cpzmk2.g-it-l.tech/wp-content/uploads/2018/07/osms.gif"><img src="../../cpzmk2.g-it-l.tech/wp-content/uploads/2018/07/osms.gif" /></a></p>
+<p><a href="https://cpzalmaty.kz/ru/call-tsentr-3000-103"><img src="../images/call-center.png" alt="call center" /></a></p>
+<p><a href="https://www.facebook.com/cpzalmaty"><img src="../../cpzmk2.g-it-l.tech/wp-content/uploads/2018/06/facebook.jpg" width="212" height="149" /></a></p></div>
+		</div>
+	
+					</div>
+										<div class="col-xs-9">
+						<div id="news">
+							
+						</div>
+						<div id="system-message-container">
+	</div>
+
+						<div class="blog" itemscope itemtype="https://schema.org/Blog">
+	
+		
+	
+	
+	
+				<div class="items-leading clearfix">
+							<div class="leading-0"
+					itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
+					
+
+	<div class="page-header">
+					<h2 itemprop="name">
+									<a href="zha-aly-tar/950-statistika-z-zine-ol-sal-andar-men-zh-jkesi-syr-bergender-ktk-kz-sajtyny-materialdaryn-pajdalanu-materialdy-m-tinni-birinshi-nemese-ekinshi-s-jleminde-negizgi-m-tin-retinde-bir-shriftpe" itemprop="url">
+						Статистика: Өз-өзіне қол салғандар мен жүйкесі сыр бергендер					</a>
+							</h2>
+				
+		
+				
+			</div>
+
+	
+<div class="icons">
+	
+					<div class="btn-group pull-right">
+				<button class="btn dropdown-toggle" type="button" id="dropdownMenuButton-950" aria-label="User tools"
+				data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+					<span class="icon-cog" aria-hidden="true"></span>
+					<span class="caret" aria-hidden="true"></span>
+				</button>
+								<ul class="dropdown-menu" aria-labelledby="dropdownMenuButton-950">
+											<li class="print-icon"> <a href="zha-aly-tar/950-statistika-z-zine-ol-sal-andar-men-zh-jkesi-syr-bergender-ktk-kz-sajtyny-materialdaryn-pajdalanu-materialdy-m-tinni-birinshi-nemese-ekinshi-s-jleminde-negizgi-m-tin-retinde-bir-shriftpe-2?tmpl=component&amp;print=1&amp;layout=default" title="Print article < Статистика: Өз-өзіне қол салғандар мен жүйкесі сыр бергендер >" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow">			<span class="icon-print" aria-hidden="true"></span>
+		Печать	</a> </li>
+																<li class="email-icon"> <a href="component/mailto/indexd32c.html?tmpl=component&amp;template=gncmsk&amp;link=598f1e0634a7cf3d5145d11f99c5330a80db807e" title="Email this link to a friend" onclick="window.open(this.href,'win2','width=400,height=450,menubar=yes,resizable=yes'); return false;" rel="nofollow">			<span class="icon-envelope" aria-hidden="true"></span>
+		E-mail	</a> </li>
+														</ul>
+			</div>
+		
+	</div>
+
+
+			<dl class="article-info muted">
+
+		
+			<dt class="article-info-term">
+									Подробности							</dt>
+
+			
+			
+			
+			
+			
+		
+					
+			
+										<dd class="hits">
+					<span class="icon-eye-open" aria-hidden="true"></span>
+					<meta itemprop="interactionCount" content="UserPageVisits:906" />
+					Просмотров: 906			</dd>						</dl>
+
+
+
+
+<p><i-frame width="420" height="315" src="https://www.ktk.kz/framevideo/131558" frameborder="0" allowfullscreen=""></i-frame></p>
+<p>&nbsp;</p>
+<p style="text-align: justify;"><span style="font-family: Roboto, sans-serif; font-size: 14px;">&nbsp; &nbsp; &nbsp; &nbsp; Статистика: Өз-өзіне қол салғандар мен жүйкесі сыр бергендер Елімізде өз-өзіне қол салатындардың көбі дәрі ішіп өледі.&nbsp;Психикалық сауықтыру күнін атап өтуге жиылған дәрігерлер осылай деп мәлімдеді. Биыл бір ғана Алматыда өмірін қимақ болғандарға қатысты 733 оқиға тіркелген. Ал жүйкесі сыр бергендердің саны 10 мыңнан асып жығылады. Алайда ресми тіркелмеген науқастар әлдеқайда көп болуы мүмкін. Автор: Салтанат Шырынхан 10.10.2019 Орал: Үйі бар да, жолы жоқ ықшамаудан &ndash; Сарыарқа Алматыда бас қосқан есепшілер не мәселе көтерді? Жат туыстар: Нотариусты кім өлтірді? &nbsp;&nbsp;&nbsp; Психикалық ауытқуы бар адамдар арнайы орталықтарға барып&nbsp;дәрігерге қаралуға қымсынады екен. Әсіресе, алып шаһарда шизофрения диагнозымен орталыққа жатқызылатындар еселенген. Ақыл-есінде ауытқушылық байқалатындардың 75 пайызы аталмыш тұқым қуалайтын дертке шалдыққан. Бүгінде балалар арасында да бұл дерт өршіп тұр. Ақ халаттылардың айтуынша, күйзелістің салдары, әлеуметтік жағдайдың төмендеуі, жұмыссыздық, сары уайымға салыну адамды ақыл-есінен адасуға әкелуі мүмкін. Дәрігерлер жүйкесі жұқарып&nbsp;ауруы асқынғандар тек дәрінің күшімен ғана өмір сүретінін жеткізді.&nbsp; Сапар Рахменшеев, Алматы қалалық психикалық сауықтыру орталығының директоры: -&nbsp;Кез келген аурудың емі бар. Егер ауру созылмалы болса, оның өршу кезеңін болдырмауға&nbsp;дәрі-дәрмек қабылдаса,&nbsp;өршу кезеңі болмайды. Кез келген ауруды емдеуге болады.</span></p>
+<p style="text-align: center;"><span style="font-family: Roboto, sans-serif; font-size: 14px;"></span><br style="margin: 0px; padding: 0px; font-family: Roboto, sans-serif; font-size: 14px;" /><img src="../images/695.png" alt="695.png" /><br style="margin: 0px; padding: 0px; font-family: Roboto, sans-serif; font-size: 14px;" /><span style="font-family: Roboto, sans-serif; font-size: 14px;">ktk.kz сайтының материалдарын пайдалану Материалды мәтіннің бірінші немесе екінші сөйлемінде негізгі мәтін ретінде бір шрифтпен орналастырылуы тиіс материалға тікелей гиперсілтеме болған кезде рұқсат етіледі.</span></p>
+<p>https://www.ktk.kz/kz/news/video/2019/10/10/131558/</p>
+<p>&nbsp;</p>
+
+
+
+				</div>
+									</div><!-- end items-leading -->
+	
+	
+																	<div class="items-row cols-1 row-0 row-fluid clearfix">
+						<div class="span12">
+				<div class="item column-1"
+					itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
+					
+
+	<div class="page-header">
+					<h2 itemprop="name">
+									<a href="zha-aly-tar/948-k-rilikti-dauasy-bar.html" itemprop="url">
+						Кәріліктің дауасы бар. 					</a>
+							</h2>
+				
+		
+				
+			</div>
+
+	
+<div class="icons">
+	
+					<div class="btn-group pull-right">
+				<button class="btn dropdown-toggle" type="button" id="dropdownMenuButton-948" aria-label="User tools"
+				data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+					<span class="icon-cog" aria-hidden="true"></span>
+					<span class="caret" aria-hidden="true"></span>
+				</button>
+								<ul class="dropdown-menu" aria-labelledby="dropdownMenuButton-948">
+											<li class="print-icon"> <a href="zha-aly-tar/948-k-rilikti-dauasy-bar425e.html?tmpl=component&amp;print=1&amp;layout=default" title="Print article < Кәріліктің дауасы бар.  >" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow">			<span class="icon-print" aria-hidden="true"></span>
+		Печать	</a> </li>
+																<li class="email-icon"> <a href="component/mailto/indexebe3.html?tmpl=component&amp;template=gncmsk&amp;link=718a5c446f62b1ec4eba01829c8d7e556d1e5d55" title="Email this link to a friend" onclick="window.open(this.href,'win2','width=400,height=450,menubar=yes,resizable=yes'); return false;" rel="nofollow">			<span class="icon-envelope" aria-hidden="true"></span>
+		E-mail	</a> </li>
+														</ul>
+			</div>
+		
+	</div>
+
+
+			<dl class="article-info muted">
+
+		
+			<dt class="article-info-term">
+									Подробности							</dt>
+
+			
+			
+			
+			
+			
+		
+					
+			
+										<dd class="hits">
+					<span class="icon-eye-open" aria-hidden="true"></span>
+					<meta itemprop="interactionCount" content="UserPageVisits:767" />
+					Просмотров: 767			</dd>						</dl>
+
+
+
+
+<p><img src="../images/WhatsApp_Image_2019-10-02_at_19.23.22_1.jpg" alt="WhatsApp Image 2019-10-02 at 19.23.22 (1).jpeg" width="455" height="303" /></p>
+<p><br /> Бүгін Алматы қалалық Психикалық сауықтыру орталығы &laquo;Халықаралық қарттар күні&raquo; қарсаңында баспасөз маслихатын өткізді. <br /> Жиында мамандар қартайған шақта әбігерге салатын деменция және Альцгеймер аурулары жайлы мәселелерді талқылады. <br /> Биыл Алматы қалалық Психикалық сауықтыру орталығында геронтология бөлімі ашылып, 5 айда 90-ға жуық қала тұрғыны емделді. Кәрілік жеткенде немесе ерте қартайғанда мазалайтын Альцгеймер кеселімен күресу , аурудың алғашқы белгілері, оның алдын-алу мақсатында атқарылып жатқан іс-шаралар жайында орталық директоры Сапар Рахменшеев ойын бөлісті. <br /> -Қазіргі таңда қарттар арасында ақыл-есінің төмендеуі, яғни Альцгеймер ауруы белең алып келе жатыр. Бұл өте өкінішті жағдай. Орталықта емделушілердің дертінің асқынуына жол бермеу үшін барлық медициналық, психологиялық көмек көрсетіледі. Ең бастысы біздің аурухананың атынан ел үркеді. Қорқудыңда керегі жоқ. Біздің мақсатымыз науқастарымызды дертінен айықтырып, еңбекке баулып, қоғамға бейімдеу. Олардың өмірге деген құлшынысын ояту. Тұрғындарға біздің есігіміз әрқашан ашық ," - дейді Алматы қалалық Психикалық сауықтыру орталығының директоры Сапар Рахменшеев.<br /> Әлем ғалымдары 2050 жылдары 60 жастан асқан адамдар саны 12 % -дан 22 % - ға дейін артады деп болжайды. Қазіргі таңда Қазақстанда 165 мың тұрғын деменциямен ауырады. Көбінесе медициналық көмекке мұқтаж қариялар дәрігерлердің көмегіне жүгінуге ұялады немесе кеселін жасырады. Өкінішке қарай келесі жылы деменция шеңгеліне 390 мың тұрғын шырмалады деп мамандар дабыл қағып жатыр. <br /> Сондықтан дерттің алғашқы белгілері пайда болған кезде медициналық көмекке жүгіну керек. Орталық басшысы БАҚ өкілдеріне науқастар серуендеп, тынығатын қысқы бақты көрсетті. Сонымен бірге Сапар Рахменшеев емделушілерді көпшілікпен етене араласуға икемдейтін еңбек терапиясының ақыл-есі кем жандар үшін пайдасын атап өтті. <br /> Тігін цехы мен баспаханада жұмыс қызған. Емделушілердің қолымен жасалған медициналық киімдер, кеңсе заттары, конверттерге сұраныс артып келеді. Себебі сапасы зор. Орталықта Альцгеймерді ,деменцияны ауыздықтау үшін атқарылған жұмыс ұшан-теңіз .</p>
+<p>&nbsp;</p>
+<p><img src="../images/WhatsApp_Image_2019-10-02_at_19.23.05.jpg" alt="WhatsApp Image 2019-10-02 at 19.23.05.jpeg" width="804" height="536" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p style="text-align: center;"><img src="../images/WhatsApp_Image_2019-10-02_at_19.22.36.jpg" alt="WhatsApp Image 2019-10-02 at 19.22.36.jpeg" width="809" height="539" /></p>
+<p>Алматы қалалық Психикалық сауықтыру орталығының баспасөз қызметі.</p>
+
+
+
+				</div>
+				<!-- end item -->
+							</div><!-- end span -->
+							</div><!-- end row -->
+																			<div class="items-row cols-1 row-1 row-fluid clearfix">
+						<div class="span12">
+				<div class="item column-1"
+					itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
+					
+
+	<div class="page-header">
+					<h2 itemprop="name">
+									<a href="zha-aly-tar/931-1303-senim-telefony-iske-osyldy.html" itemprop="url">
+						1303 сенім телефоны іске қосылды. 					</a>
+							</h2>
+				
+		
+				
+			</div>
+
+	
+<div class="icons">
+	
+					<div class="btn-group pull-right">
+				<button class="btn dropdown-toggle" type="button" id="dropdownMenuButton-931" aria-label="User tools"
+				data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+					<span class="icon-cog" aria-hidden="true"></span>
+					<span class="caret" aria-hidden="true"></span>
+				</button>
+								<ul class="dropdown-menu" aria-labelledby="dropdownMenuButton-931">
+											<li class="print-icon"> <a href="zha-aly-tar/931-1303-senim-telefony-iske-osyldy425e.html?tmpl=component&amp;print=1&amp;layout=default" title="Print article < 1303 сенім телефоны іске қосылды.  >" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow">			<span class="icon-print" aria-hidden="true"></span>
+		Печать	</a> </li>
+																<li class="email-icon"> <a href="component/mailto/indexa912.html?tmpl=component&amp;template=gncmsk&amp;link=0ddb13cf8168bd27da94e0e7aaa4e38501d7586c" title="Email this link to a friend" onclick="window.open(this.href,'win2','width=400,height=450,menubar=yes,resizable=yes'); return false;" rel="nofollow">			<span class="icon-envelope" aria-hidden="true"></span>
+		E-mail	</a> </li>
+														</ul>
+			</div>
+		
+	</div>
+
+
+			<dl class="article-info muted">
+
+		
+			<dt class="article-info-term">
+									Подробности							</dt>
+
+			
+			
+			
+			
+			
+		
+					
+			
+										<dd class="hits">
+					<span class="icon-eye-open" aria-hidden="true"></span>
+					<meta itemprop="interactionCount" content="UserPageVisits:1627" />
+					Просмотров: 1627			</dd>						</dl>
+
+
+
+
+<p style="text-align: justify;"><span style="font-size: 14pt; font-family: 'times new roman', times;">&nbsp; &nbsp;&nbsp;</span><img src="../images/Senym.jpg" alt="Senym.jpg" /></p>
+<p>&nbsp;</p>
+<p><span style="text-align: justify; font-size: 14pt; font-family: 'times new roman', times;">&nbsp;Алматыда&nbsp;<strong>1303</strong>&nbsp;сенім телефоны іске қосылды . Осы телефонға хабарласқан тұрғындарға Қалалық Психикалық сауықтыру орталығының тәжірибелі мамандары жедел психологиялық көмек көрсетеді. Сенім телефоны тәулік бойы жұмыс істейді және қызметі тегін. Әрі психологиялық көмек сұраған азаматтар жайлы барлық мәлімет құпия сақталады. Ескеретін тағы бір жәйт , 3103 қалалық байланыс номері.&nbsp;</span><br style="text-align: justify;" /><span style="text-align: justify; font-size: 14pt; font-family: 'times new roman', times;">4 жылдан бері шаһар жұртшылығына, қонақтарға тұрмыс тауқыметінен , әлеуметтік түйіткілдерден қажыған және күйзелістен арылудың жолын іздегендерге Психикалық сауықтыру орталығының&nbsp;<strong>8727-376-56-60, 87089832863</strong>&nbsp;сенім телефондары үздіксіз психологиялық көмек көрсетіп келеді.&nbsp;</span><br style="text-align: justify;" /><span style="text-align: justify; font-size: 14pt; font-family: 'times new roman', times;">Былтыр 1000 астам ,биыл 1800 &ndash;ге жуық тұрғын сенім телефоны арқылы түйіткілін айтып, шерін тарқатқан. Ал айына 260 адам қоңырау шалған.&nbsp;</span><br style="text-align: justify;" /><span style="text-align: justify; font-size: 14pt; font-family: 'times new roman', times;">Көбінесе әлеуметтік проблемалар, ерлі-зайыптылардың кикілжіңі , отбасындағы түйіткілдерді шешуге , ене мен келін арасындағы ұрыс-керістің тігісін тарқатуға, ата-анасының қамқорлығына мұқтаж жасөспірімдер, суицид алдында күйзеліске психологтардан араша сұрап, көмегіне жүгінген.&nbsp;</span><br style="text-align: justify;" /><span style="text-align: justify; font-size: 14pt; font-family: 'times new roman', times;">Алып қаланың Психикалық сауықтыру орталығының сенім телефондары жан дертіне дауа іздегендерге әрқашан көмектеседі.</span></p>
+
+
+
+				</div>
+				<!-- end item -->
+							</div><!-- end span -->
+							</div><!-- end row -->
+																			<div class="items-row cols-1 row-2 row-fluid clearfix">
+						<div class="span12">
+				<div class="item column-1"
+					itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
+					
+
+	<div class="page-header">
+					<h2 itemprop="name">
+									<a href="zha-aly-tar/923-nasha-orly-a-t-ueldi-yz-kelinshekterdi-fotok-rmesi-tt.html" itemprop="url">
+						Нашақорлыққа тәуелді қыз –келіншектердің фотокөрмесі өтт					</a>
+							</h2>
+				
+		
+				
+			</div>
+
+	
+<div class="icons">
+	
+					<div class="btn-group pull-right">
+				<button class="btn dropdown-toggle" type="button" id="dropdownMenuButton-923" aria-label="User tools"
+				data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+					<span class="icon-cog" aria-hidden="true"></span>
+					<span class="caret" aria-hidden="true"></span>
+				</button>
+								<ul class="dropdown-menu" aria-labelledby="dropdownMenuButton-923">
+											<li class="print-icon"> <a href="zha-aly-tar/923-nasha-orly-a-t-ueldi-yz-kelinshekterdi-fotok-rmesi-tt425e.html?tmpl=component&amp;print=1&amp;layout=default" title="Print article < Нашақорлыққа тәуелді қыз –келіншектердің фотокөрмесі өтт >" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow">			<span class="icon-print" aria-hidden="true"></span>
+		Печать	</a> </li>
+																<li class="email-icon"> <a href="component/mailto/indexa557.html?tmpl=component&amp;template=gncmsk&amp;link=82c0fc14231bb6a64a607930cd90fc0fb99c21e6" title="Email this link to a friend" onclick="window.open(this.href,'win2','width=400,height=450,menubar=yes,resizable=yes'); return false;" rel="nofollow">			<span class="icon-envelope" aria-hidden="true"></span>
+		E-mail	</a> </li>
+														</ul>
+			</div>
+		
+	</div>
+
+
+			<dl class="article-info muted">
+
+		
+			<dt class="article-info-term">
+									Подробности							</dt>
+
+			
+			
+			
+			
+			
+		
+					
+			
+										<dd class="hits">
+					<span class="icon-eye-open" aria-hidden="true"></span>
+					<meta itemprop="interactionCount" content="UserPageVisits:742" />
+					Просмотров: 742			</dd>						</dl>
+
+
+
+
+<p><img src="../images/1b0912f1-54f9-4ca7-96b7-51cbcd0b29ae.jpg" alt="1b0912f1-54f9-4ca7-96b7-51cbcd0b29ae.jpg" width="504" height="378" /></p>
+<p><span style="font-size: 14pt; line-height: 107%; font-family: 'Times New Roman', serif;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Нашақорлыққа тәуелді қыз &ndash;келіншектердің фотокөрмесі өтті.</span></p>
+<p><span style="font-size: 14pt; line-height: 107%; font-family: 'Times New Roman', serif;">28 маусымда Алматы қалалық Психологиялық сауықтыру орталығында &laquo;Қызғылт сары таң&raquo; деп аталатын фотокөрме өтті. Көрмеге есірткіге тәуелді әйелдердің суреттері қойылған. &nbsp;Олар отбасынан айырылған, түрмеде жазасын өтеген және туысқандары теріс айналып, есірткісіз өмір сүре алмайтын , тәуелділік тағдырын талқандаған жандар. </span></p>
+<p><span style="font-size: 14pt; line-height: 107%; font-family: 'Times New Roman', serif;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Фотокөрмеге сурет кейіпкерлері декелді. Жұртшылыққа проблемаларын әңгімеледі және бет-жүзін ешкімнен жасырған жоқ. </span></p>
+<p><span style="font-size: 14pt; line-height: 107%; font-family: 'Times New Roman', serif;">Көрмеге қатысушылар нашақорлықтың зардабы , &nbsp;гендерлік теңсіздікті жою, медициналық, әлеуметтік ,құқықтық қызметтерге қаражат бөлу &nbsp;қажеттігін айтады. Сондай-ақ қыз-келіншектер қоғамдаопиоидтік алмастыру жобасына шектеуқою туралы пікірлерді құптамайтынын және &nbsp;&nbsp;өздерінің наразылықтарын қызғылт сары түс арқылы паш етуге бел буыпты. </span></p>
+<p style="margin-left: 27.75pt; text-indent: -18pt;"><span style="font-size: 14pt; line-height: 107%;">-<span style="font-size: 7pt; line-height: normal; font-family: 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span><span style="font-size: 14pt; line-height: 107%; font-family: 'Times New Roman', serif;">Мен 22 жыл нашақор ретінде есепте тұрамын. Оның 15 жарым жыл түрмеде жазамды өтедім. Бастапқыда ұрлықпен ұсталдым, кейін есірткі сатып, бас бостандығымнан айырылдым. &nbsp;2 жылдан бері есірткіні алмастырушы препаратты қабылдаймын.&nbsp; Екінші күйеуіммен осы бағдарламаға қатысып, тұрмысымыз оңалды,өмірім өзгерді. &nbsp;Жұмысқа орналастық. Есірткіні бұрынғыдай іздемеймін, қоғамның біз туралы &nbsp;пікірінің өзгергенін қалаймын, &nbsp;-дейді Алматы тұрғыны Маржан Жүнісова. </span></p>
+<p style="margin-left: 27.75pt;"><span style="font-size: 14pt; line-height: 107%; font-family: 'Times New Roman', serif;">Алматы қалалық психологиялық сауықтыру орталығының директоры Сапар Рахменшеевтің айтуынша опиоидтік алмастыру емдеу жобасына&nbsp; ЖИТС инфекциясын жұқтырған , оған тәуелділіктен бірнеше жыл бойы айықпаған нашақорларды комиссия мүшелері іріктейтінін айтады. Екі жыл бойы бағдарламаның көмегімен&nbsp; жұмысқа орналасқан, қоғамдық іс-шараларға&nbsp; атсалысып, отбасына оралған науқастар бар.</span></p>
+<p style="margin-left: 27.75pt; text-indent: -18pt;"><span style="font-size: 14pt; line-height: 107%;">-<span style="font-size: 7pt; line-height: normal; font-family: 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span><span style="font-size: 14pt; line-height: 107%; font-family: 'Times New Roman', serif;">&nbsp;&nbsp;&nbsp;Соңғы кездері метадон терапиясымен емделушілер&nbsp; саны артып келеді. Қазір бұйрыққа сәйкес ЖИТС дертіне шалдыққандар ғана емес бірнеше рет &nbsp;есірткіден бас тартуға тырысып, талай жыл емделіп, шипа қонбаған емделушілердің ұсынысын қабылдап жатырмыз. Комиссия талап-ережеге сәйкес үміткерлерді іріктеп, әрі қарай емдейміз, -дейді Орталықтың директоры Сапар Рахменшеев. </span></p>
+<p><span style="font-size: 14pt; line-height: 107%; font-family: 'Times New Roman', serif;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Метадон терапиясы есірткіге тәуелділіктен емдеудің бір әдісі. Мамандардың айтуынша эйфория туғызбайды және есірткіге деген құмарлықтан құтылады. Адамның есірткі заттарына деген психологиялық тәуелділігін жоюға ықпал етеді. </span></p>
+<p><span style="font-size: 14pt; line-height: 107%; font-family: 'Times New Roman', serif;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Бүгінгі фото көрмеге &laquo;Жазалаудың орнына бірге қолдайық&raquo; атты халықаралық компанияның белсенділері ,&nbsp; Республикалық психикалық сауықтыру ғылыми-практикалық орталығы , &laquo;Реванш&raquo;, &laquo;Қазақстандағы ЖИТС &ndash;пен өмір сүретін әйелдер&raquo; қоғамдық қорларының өкілдері қатысты.&nbsp;&nbsp; </span></p>
+<p><span style="font-size: 14pt; line-height: 107%; font-family: 'Times New Roman', serif;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Ұйымдастырушылар метадон терапиясы ЖИТС індетіне тосқауыл болатын бірден-бір амал деп есептейді.&nbsp;<img src="../images/30244ce1-1085-4538-8640-f092d1443f7c.jpg" alt="30244ce1-1085-4538-8640-f092d1443f7c.jpg" width="767" height="575" /></span></p>
+<p>&nbsp;</p>
+<p><img src="../images/4a05a509-425b-4873-a81f-3c6d7eab6d44.jpg" alt="4a05a509-425b-4873-a81f-3c6d7eab6d44.jpg" width="757" height="568" /></p>
+<p><img src="../images/6eae9305-ffba-4c51-bb40-d3776f37f2e0.jpg" alt="6eae9305-ffba-4c51-bb40-d3776f37f2e0.jpg" width="748" height="561" /></p>
+
+
+
+				</div>
+				<!-- end item -->
+							</div><!-- end span -->
+							</div><!-- end row -->
+																			<div class="items-row cols-1 row-3 row-fluid clearfix">
+						<div class="span12">
+				<div class="item column-1"
+					itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
+					
+
+	<div class="page-header">
+					<h2 itemprop="name">
+									<a href="zha-aly-tar/922-zhas-spirimdernasha-orly-y-b-l-te-auipti-bylys.html" itemprop="url">
+						Жасөспірімдер нашақорлығы – бұл өте қауіпті құбылыс					</a>
+							</h2>
+				
+		
+				
+			</div>
+
+	
+<div class="icons">
+	
+					<div class="btn-group pull-right">
+				<button class="btn dropdown-toggle" type="button" id="dropdownMenuButton-922" aria-label="User tools"
+				data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+					<span class="icon-cog" aria-hidden="true"></span>
+					<span class="caret" aria-hidden="true"></span>
+				</button>
+								<ul class="dropdown-menu" aria-labelledby="dropdownMenuButton-922">
+											<li class="print-icon"> <a href="zha-aly-tar/922-zhas-spirimdernasha-orly-y-b-l-te-auipti-bylys425e.html?tmpl=component&amp;print=1&amp;layout=default" title="Print article < Жасөспірімдер нашақорлығы – бұл өте қауіпті құбылыс >" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow">			<span class="icon-print" aria-hidden="true"></span>
+		Печать	</a> </li>
+																<li class="email-icon"> <a href="component/mailto/index9789.html?tmpl=component&amp;template=gncmsk&amp;link=2e7abe65003b032c36ef1e29ee87153cc700fd30" title="Email this link to a friend" onclick="window.open(this.href,'win2','width=400,height=450,menubar=yes,resizable=yes'); return false;" rel="nofollow">			<span class="icon-envelope" aria-hidden="true"></span>
+		E-mail	</a> </li>
+														</ul>
+			</div>
+		
+	</div>
+
+
+			<dl class="article-info muted">
+
+		
+			<dt class="article-info-term">
+									Подробности							</dt>
+
+			
+			
+			
+			
+			
+		
+					
+			
+										<dd class="hits">
+					<span class="icon-eye-open" aria-hidden="true"></span>
+					<meta itemprop="interactionCount" content="UserPageVisits:723" />
+					Просмотров: 723			</dd>						</dl>
+
+
+
+
+<p><img src="../images/c89757a0-6cc6-4b57-aeba-a9087b79f3ad.jpg" alt="c89757a0-6cc6-4b57-aeba-a9087b79f3ad.jpg" width="505" height="410" /></p>
+<p><strong><span style="font-size: 14pt; line-height: 107%; font-family: 'Times New Roman', serif;">Жасөспірімдер нашақорлығы &ndash; бұл өте қауіпті құбылыс. </span></strong></p>
+<p style="text-align: justify;"><span style="font-family: 'times new roman', times; font-size: 14pt;">Психобелсендізаттардықолданужәнеолардытеріспайдалану тек қанадәрігерлер, социологтар, психологтардығанаеместұтасқоғамды да мазалайтынелеулімәселеніңбіріболыпотыр. Жасөспірімдердіңпсихикасынаесеңгірететінәсерберетінәртүрлімедициналықемесдәрілер, сондай-ақесірткілер мен басқа да заттарқолданукеңінентаралуда.</span></p>
+<p style="text-align: justify;"><span style="font-family: 'times new roman', times; font-size: 14pt;">Жасөспірімдержасыбиологиялықжәнепсихологиялықерекшеліктеріменқатар, алкоголь жәнеесірткініқосаесептегендебасқа да психобелсендізаттардытеріспайдалануғабелгілітүрдетәуекелжасауменсипатталады.</span></p>
+<p style="text-align: justify;"><span style="font-family: 'times new roman', times; font-size: 14pt;">Заңсызпсихобелсендізататарғажататаындар, бұлжабайыөсетінкендірдіңтуындысы &ndash; марихуана, гашиш, анаша; опиоидтар (көкнар, апиын, морфий);&nbsp; ынталандырғыштар (шабыттану, кокаин, эфедрин);&nbsp; галлюциногендер; депрессанттар, сондай-ақкөптегенбасқа да заңғақарсызаттардықолдану, таратужәнесақтау. Заңсызесірткілержасөспірімдердіңпсихикасынсемдіріпоныңойлау, шешімқабылдау,&nbsp; өзініңмінез-құлқынбақылаужағдайынболдырмай, яғнибасқаларсияқтыөмірсүреалмайтындайхалгежеткізеді. Осындайалапаткүшініңболуынабайланыстыбұлзаттарәлемніңбарлықелдеріндезаңғақарсыболыптанылған.</span></p>
+<p style="text-align: justify;"><span style="font-family: 'times new roman', times; font-size: 14pt;">Жасөспірімдернашақорлығы &ndash; бұлөтеқауіптіқұбылыс. Жасөспірімдердіңесірткігетәуелділігініңемделуіқиын, көбіндеесірткіден бас тартуоларүшінмәжбүрлікжәнеата-аналарыныңқалауысияқтыболыпкөрінеді. Бұлжастабалалардыңкөңіл-күйіқұбылмалы,&nbsp; өздерінтәуелсізсезінгілерікеледіжәнебарлығынқарсыерегісіпжасайды. Өкінішкеорай, мұндай &laquo;қыңырлықтың&raquo; бағасыөтежоғары.</span></p>
+<p style="text-align: justify;"><span style="font-family: 'times new roman', times; font-size: 14pt;">Жасөспірімдердепсихобелсендізаттардықолданукезіндемінез-құлықтары мен көңіл-күйлеріндесебепсізөзгерістербайқалады. Осығанбайланыстыжасөспірімдердеқате улану, оныңқайталануысияқтыжағдайларданерекшесақ болу керек.&nbsp; осындайуланулардыңнегізіндежиі, бірақәрдайымемеспсихобелсендідәрілердіартықдозалаужағдайларыкездеседі. Барлықжағдайлардаата-аналарнемесемұғалімдер нарколог-дәрігерлерден консультация алуларыкерек. Нашақорлыққұмарлықтыертерекбайқаса, медициналықжәнепсихологиялықәсерлерқолданып, жасөспірімдіқұтқаружеңілірекболады. Жасөспірімдерденашақорлықтыңкөріністеріәртүрліболуымүмкінжәнеолесірткізаттарыныңтүрінебайланыстыболады.&nbsp; Алайдаата-аналардыңбаланыңесірткіқабалдапжүргенінбілугеболатынолардыңортақбелгісіболады.</span></p>
+<p style="text-align: justify;"><span style="font-family: 'times new roman', times; font-size: 14pt;">Біріншіден, оныңмінез-құлқыөзгереді, жасөспірімсабаққадегенқызығушылығын, бұрынғыәуестенушілігінжоғалтады, сыныптастары мен достарынанбөлінебастайды, өтірікайтабастайды, көпуақытын &laquo;жаңадостарымен&raquo; өткізеді, ашуланшақ, күйгелек, көңіл-күйіқұбылмалы &ndash; көңілдікүйдентежелгенкүйгедейін, ата-анасыныңтыйымсалған, шектеуқойғаннәрселерінбұзады, үйдіңжұмысынорындауданқашады, үйденбірнешекүнгекетіпқалуы да мүмкін. Ата-аналарынанқашады, ұзынжеңкиімдеркиеді, үйденақшажәнеқымбатзаттаржоғалабастайды.</span></p>
+<p style="text-align: justify;"><span style="font-family: 'times new roman', times; font-size: 14pt;">Нашақорлықпензардапшегетінжасөспірімдердіңсыртқытүріөзгереді: терініңтүрі- бозғылт-сұр, киімі мен шашы&nbsp; -жағымсыз, сүйкімсіз, аяқ-қолдарыісінуімүмкін. Нерв жүйесіжағынан &ndash; қозғалысжәнесөйлеуүйлесімділігібұзылған.</span></p>
+<p style="text-align: justify;"><span style="font-family: 'times new roman', times; font-size: 14pt;">Есірткініңжасөспірімніңорганизмінеәсеретуіересекадамғаәсеретуденәлдеқайдакүштірек. Себебібаланыңорганизмінің даму шыңыол 12-15 жастараралығы.&nbsp; Еңбірінші ми азапшегеді- жасөспірімбіразуақыттаинтеллектуалдықабілетінжоғалтады,&nbsp; естиесақтауқабілетінашарлайды. Есірткінітұрақтықабылдауорганизмніңтолықтайсозылмалыулануынаәкеліпсоғады,&nbsp; соныңсебебінен иммунитет төмендейді, өсужәне даму баяулайды, орталық нерв жүйесініңжұмысыбұзылады. Есірткілерәлітолықкүйіндеқалыптаспағанрепродуктивтіжүйегетерісәсерінтигізеді. Екіжыныстыңбалаларында да патологиялықөзгерістерпайдаболады, оларбедеуліккенемесеұрықтыңдұрысдамымауынаәкеліпсоғады. Жасөспірімесірткігетәуелділікжағдайындаәдепсізжыныстықбайланысқатүсіп, соныңсебебіненсифлис, АИТВ инфекциясын, В гепатитітіннемесе ЖИТС&nbsp; жұқтыруымүмкін.</span></p>
+<p style="text-align: justify;"><span style="font-family: 'times new roman', times; font-size: 14pt;">Жасөспірімдікнашақорлықтыңерекшелігібұлтәуелділіктіңемделуіқиын. Психотроптықзаттардантолықтүрде бас тартутиімділігіолнашақорлықтытастау.</span></p>
+<p style="text-align: justify;"><span style="font-family: 'times new roman', times; font-size: 14pt;">Есірткігетәуелдіжасөспірімдердеондайниетжоқ. Оларемделудімәжбүрлік, жазанемесенеғұрлыммаңыздымәселелерденжалтарутәсілісияқтықарайды.&nbsp; Оғанбұлайшақарау, рахаталатынзаттаржасөспірімніңмиынаәсеретіп, оныңинтеллектуалдықжәнеталдауқабілеттілігінтөмендетеді. Сондықтанолардыңкөпшілігіұзақуақыттықемненкейін де есуастандырғышзаттарғақайтаданоралады.</span></p>
+<p style="text-align: justify;"><span style="font-family: 'times new roman', times; font-size: 14pt;">Марихуана (нақтыатыканнабис) &ndash; психобелсенді (есірткілікзаты), кендірденалынады,&nbsp; каннабиноидтобынқұратынерекшеқұрылған&nbsp;&nbsp; тек қанакендірдекездесетін 500-ге таяукомпоненттенқұрылғанбиологиялықбелсендізат.</span></p>
+<p style="text-align: justify;"><span style="font-family: 'times new roman', times; font-size: 14pt;">Марихуана қандайзиянкелтіреді?</span></p>
+<p style="text-align: justify;"><span style="font-family: 'times new roman', times; font-size: 14pt;">-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; марихуана&nbsp; ішунемесетарту (түтінінжұту) арқылыөтеқуаттыпсихобелсендізат;</span></p>
+<p style="text-align: justify;"><span style="font-family: 'times new roman', times; font-size: 14pt;">-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; марихуана&nbsp;&nbsp; жүргізудінемесеназараударудытөмендетуімүмкін (оны күрделімеханизмдер мен автомобильдержүргізгендеқолдануғаболмайды);</span></p>
+<p style="text-align: justify;"><span style="font-family: 'times new roman', times; font-size: 14pt;">-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; кофеинменараластырсаестесақтауқабілетінашарлайды;</span></p>
+<p style="text-align: justify;"><span style="font-family: 'times new roman', times; font-size: 14pt;">-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; марихуананықабылдаужүрекұстамасынболдыруымүмкін;</span></p>
+<p style="text-align: justify;"><span style="font-family: 'times new roman', times; font-size: 14pt;">-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; марихуананықабылдауөтесубъективтісезілетінмасболуғаәкеліпсоғады, олқабылдау, көңіл-күй, мінез-құлыққажәнетанымдыққабілетінөзгертеді, егержоғары доза қабылдасаестужәнекөругаллюцинациясыпайдаболады;</span></p>
+<p style="text-align: justify;"><span style="font-family: 'times new roman', times; font-size: 14pt;">-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; марихуананықабылдаууытты, нейроулағыш, психогендіәсербереді (сөйлеуанықтылығынжоғалту, бейқамдық, әумесерлікнемесеелеулікүдіктілік, байыпсызүрей, қорқыныш, мазасыздық );</span></p>
+<p style="text-align: justify;"><span style="font-family: 'times new roman', times; font-size: 14pt;">-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; марихуананықабылдаудакөзқызарады, ауызқуысықұрғайды, ыстықнемесесуық болу, жүрекқағысыжиілейді, бұлшықеттерібосайды, демалужиілігіұлғаяды;</span></p>
+<p style="text-align: justify;"><span style="font-family: 'times new roman', times; font-size: 14pt;">-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; марихуана айқынэйфорияғаәкеледі, олқайтаданқолдануқажеттілігінтудырады. Неғұрлыммаңыздыжанамаәсерлері де бар: аса үрейліреакцияларжәнеөткір психоз (үрейнемесеабыржу, паранойдтысанждырақ, қоршағанортаныңбүлінгендігінсезіну, галлюцинация);</span></p>
+<p style="text-align: justify;"><span style="font-family: 'times new roman', times; font-size: 14pt;">-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; марихуананықолдану С гепатитінжұқтырғандардабауырфиброзыныңпайдаболуынаәкеліпсоғады.</span></p>
+<p style="text-align: justify;"><span style="font-family: 'times new roman', times; font-size: 14pt;">Марихуананықолданумиғатікелей,&nbsp; әсіресеестесақтау, оқу, назараудару, реакция жылдамдығынажауаптыучаскегеәсеретеді. Жасөспірімніңойлауқабілеті, сана, ойлауқызметі, шешімқабылдаубарысындатерісәсерлердіқабылдаудаөтесезімтал.</span></p>
+<p style="text-align: justify;"><span style="font-family: 'times new roman', times; font-size: 14pt;">Марихуананықабылдаубелгілері:</span></p>
+<p style="text-align: justify;"><span style="font-family: 'times new roman', times; font-size: 14pt;">Қабылдаусимптомдары: &laquo;Ауыр&raquo; немесекомпульсивтітамақтану (марихуана асқазанныңқыщқылдығынбұзады, одан ас қорытубұзылады ), көзқабынады, қызарады, аздапқисайады (адамкөзінашыптұруғақиналады),&nbsp; &laquo;мақтаауыз&raquo;(ауызқуысыныңқұрғауы), тоқтаусыз, жөнсізкүлу, ұмытшақтық, естесақтауқабілетіненайырылу, әлсіздік, сылбырлық, баяу моторика, тұрақтыемес паранойя ұстамасы&nbsp; (күштіуланғанкезденемесеадаммарихуананныңбасқаесітрткілерменараласқанынбілмегенкезде), галлюцинация, жалқаулық, талаптанбау, топастық , адамныңнашақорлықмаскезіндеболғандағыденедегі, шаштағы, к&hellip;</span></p>
+<p style="text-align: justify;"><span style="font-family: 'times new roman', times; font-size: 14pt;">Марина Белобородька Алматы қалалық Психикалық сауықтыру орталығының нарколог &ndash;психиатры&nbsp;</span></p>
+
+
+
+				</div>
+				<!-- end item -->
+							</div><!-- end span -->
+							</div><!-- end row -->
+						
+			<div class="items-more">
+			
+<ol class="nav nav-tabs nav-stacked">
+			<li>
+			<a href="zha-aly-tar/916-densauly-adam-shin-ba-a-zhetpes-bajly.html">
+				«Денсаулық - адам үшін баға жетпес байлық.»</a>
+		</li>
+			<li>
+			<a href="zha-aly-tar/909-parke-28-panfilovtsev-provedena-aktsiya-pod-vse-chto-nuzhno-znat-ob-osms-2.html">
+				    28 Панфиловшылар саябағында «МӘМС жөнінде не білу керек» атты акция өтті.</a>
+		</li>
+			<li>
+			<a href="zha-aly-tar/907-m-ms-engizudi-meditsinaly-jym-a-berer-pajdasy-andaj.html">
+				МӘМС енгізудің медициналық ұйымға берер пайдасы қандай?</a>
+		</li>
+			<li>
+			<a href="zha-aly-tar/910-za-kogo-plachu-skolko-platim-osms-2.html">
+				Орталық мәдениет және демалыс саябағында  «МӘМС жөнінде не білу керек» атты акция өтті.</a>
+		</li>
+	</ol>
+		</div>
+	
+				<div class="pagination">
+							<p class="counter pull-right"> Страница 17 из 36 </p>
+						<ul class="pagination-list"><li><a title="В начало" href="zha-aly-tar.html" class="pagenav"><span class="icon-first"></span></a></li><li><a title="Назад" href="zha-aly-tarec9b.html?start=75" class="pagenav"><span class="icon-previous"></span></a></li><li class="hidden-phone"><a title="12" href="zha-aly-tar6119.html?start=55" class="pagenav">12</a></li><li class="hidden-phone"><a title="13" href="zha-aly-tarc61e.html?start=60" class="pagenav">13</a></li><li class="hidden-phone"><a title="14" href="zha-aly-tar581d.html?start=65" class="pagenav">...</a></li><li class="hidden-phone"><a title="15" href="zha-aly-tar197c.html?start=70" class="pagenav">15</a></li><li class="hidden-phone"><a title="16" href="zha-aly-tarec9b.html?start=75" class="pagenav">16</a></li><li class="active hidden-phone"><a>17</a></li><li class="hidden-phone"><a title="18" href="zha-aly-tar2301.html?start=85" class="pagenav">18</a></li><li class="hidden-phone"><a title="19" href="zha-aly-tard64c.html?start=90" class="pagenav">19</a></li><li class="hidden-phone"><a title="20" href="zha-aly-tar6c06.html?start=95" class="pagenav">...</a></li><li class="hidden-phone"><a title="21" href="zha-aly-tar27d2.html?start=100" class="pagenav">21</a></li><li><a title="Вперёд" href="zha-aly-tar2301.html?start=85" class="pagenav"><span class="icon-next"></span></a></li><li><a title="В конец" href="zha-aly-tarbe7b.html?start=175" class="pagenav"><span class="icon-last"></span></a></li></ul> </div>
+	</div>
+											</div>
+									</div>
+			</div>
+		</div>
+	</div>	
+	<div id="section-2">
+		<div class="container">
+			<div class="row">
+				<div class="grey clearfix">
+					<div class="col-xs-4">
+						<div class="item">
+							
+						</div>
+					</div>
+					<div class="col-xs-4">
+						<div class="item">
+							
+						</div>
+					</div>
+					<div class="col-xs-4">
+						<div class="item">
+							
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div id="section-3">
+		<div class="container">
+			<div class="row">
+				<div class="white clearfix">
+					<div class="items">
+						
+<div style="border: 0px !important;">
+<div id="djslider-loader215" class="djslider-loader djslider-loader-default" data-animation='{"auto":"1","looponce":"0","transition":"easeInOutExpo","css3transition":"cubic-bezier(1.000, 0.000, 0.000, 1.000)","duration":400,"delay":3400}' data-djslider='{"id":"215","slider_type":"0","slide_size":250,"visible_slides":"6","direction":"left","show_buttons":"0","show_arrows":"1","preload":"800","css3":"1"}' tabindex="0">
+    <div id="djslider215" class="djslider djslider-default" style="height: 180px; width: 1490px; max-width: 1490px !important;">
+        <div id="slider-container215" class="slider-container">
+        	<ul id="slider215" class="djslider-in">
+          		          			<li style="margin: 0 10px 0px 0 !important; height: 180px; width: 240px;">
+          					            											<a  href="http://www.enbek.gov.kz/kk" target="_blank">
+															<img class="dj-image" src="../images/gos-site/site/min-rk-kz.jpg" alt="ҚАЗАҚСТАН РЕСПУБЛИКАСЫ ЕҢБЕК ЖӘНЕ ХАЛЫҚТЫ ӘЛЕУМЕТТІК ҚОРҒАУ МИНИСТРЛІГІ"  style="width: 100%; height: auto;"/>
+															</a>
+																									
+						
+					</li>
+                          			<li style="margin: 0 10px 0px 0 !important; height: 180px; width: 240px;">
+          					            											<a  href="http://almaty.gov.kz/page.php" target="_blank">
+															<img class="dj-image" src="../images/gos-site/site/almaty-kz.jpg" alt="Акимат г. Алматы"  style="width: 100%; height: auto;"/>
+															</a>
+																									
+						
+					</li>
+                          			<li style="margin: 0 10px 0px 0 !important; height: 180px; width: 240px;">
+          					            											<a  href="http://www.enbek.gov.kz/ru/" target="_blank">
+															<img class="dj-image" src="../images/gos-site/site/enbek-kz.jpg" alt="МИНИСТЕРСТВО ТРУДА И СОЦИАЛЬНОЙ ЗАЩИТЫ НАСЕЛЕНИЯ РЕСПУБЛИКИ КАЗАХСТАН"  style="width: 100%; height: auto;"/>
+															</a>
+																									
+						
+					</li>
+                          			<li style="margin: 0 10px 0px 0 !important; height: 180px; width: 240px;">
+          					            											<a  href="http://strategy2050.kz/ru/page/gosprog1" target="_blank">
+															<img class="dj-image" src="../images/gos-site/site/salamat.jpg" alt="Саламатты Қазақстан"  style="width: 100%; height: auto;"/>
+															</a>
+																									
+						
+					</li>
+                          			<li style="margin: 0 10px 0px 0 !important; height: 180px; width: 240px;">
+          					            											<a  href="http://www.almatyzdrav.kz/kz/" target="_blank">
+															<img class="dj-image" src="../images/gos-site/site/zdraz-almaty-kz.jpg" alt="Алматы қаласы Денсаулық сақтау басқармасы"  style="width: 100%; height: auto;"/>
+															</a>
+																									
+						
+					</li>
+                          			<li style="margin: 0 10px 0px 0 !important; height: 180px; width: 240px;">
+          					            											<a  href="http://almatymed.kz/" target="_blank">
+															<img class="dj-image" src="../images/uzalmaty.jpg" alt="Almaty Hospitals Association"  style="width: 100%; height: auto;"/>
+															</a>
+																									
+						
+					</li>
+                          			<li style="margin: 0 10px 0px 0 !important; height: 180px; width: 240px;">
+          					            											<a  href="http://nurotan.kz/" target="_blank">
+															<img class="dj-image" src="../images/gos-site/site/falgnurotan.jpg" alt="Нур отан"  style="width: 100%; height: auto;"/>
+															</a>
+																									
+						
+					</li>
+                          			<li style="margin: 0 10px 0px 0 !important; height: 180px; width: 240px;">
+          					            											<a  href="https://fms.kz/ru" target="_blank">
+															<img class="dj-image" src="../images/fms.jpg" alt="НАО «Фонд социального медицинского страхования»"  style="width: 100%; height: auto;"/>
+															</a>
+																									
+						
+					</li>
+                          			<li style="margin: 0 10px 0px 0 !important; height: 180px; width: 240px;">
+          					            											<img class="dj-image" src="../images/banners/zdrav.jpg" alt="Zdrav.kz"  style="width: 100%; height: auto;"/>
+																									
+						
+					</li>
+                          			<li style="margin: 0 10px 0px 0 !important; height: 180px; width: 240px;">
+          					            											<a  href="http://www.rcrz.kz/index.php/ru/" target="_blank">
+															<img class="dj-image" src="../images/banners/kz1.png" alt="РЦРЗ"  style="width: 100%; height: auto;"/>
+															</a>
+																									
+						
+					</li>
+                          			<li style="margin: 0 10px 0px 0 !important; height: 180px; width: 240px;">
+          					            											<img class="dj-image" src="../images/%d0%9e%d0%a1%d0%9c%d0%a1/WhatsApp_Image_2025-12-19_at_08.53.09.jpg" alt="ОСМС"  style="width: 100%; height: auto;"/>
+																									
+						
+					</li>
+                          			<li style="margin: 0 10px 0px 0 !important; height: 180px; width: 240px;">
+          					            											<img class="dj-image" src="../images/%d0%9e%d0%a1%d0%9c%d0%a1/WhatsApp_Image_2025-12-19_at_08.53.10.jpg" alt="ОСМС 2"  style="width: 100%; height: auto;"/>
+																									
+						
+					</li>
+                          			<li style="margin: 0 10px 0px 0 !important; height: 180px; width: 240px;">
+          					            											<img class="dj-image" src="../images/%d0%9e%d0%a1%d0%9c%d0%a1/WhatsApp_Image_2025-12-19_at_08.53.10_1.jpg" alt="ОСМС 3"  style="width: 100%; height: auto;"/>
+																									
+						
+					</li>
+                          			<li style="margin: 0 10px 0px 0 !important; height: 180px; width: 240px;">
+          					            											<img class="dj-image" src="../images/%d0%9e%d0%a1%d0%9c%d0%a1/WhatsApp_Image_2025-12-19_at_08.53.10_2.jpg" alt="ОСМС 4"  style="width: 100%; height: auto;"/>
+																									
+						
+					</li>
+                          			<li style="margin: 0 10px 0px 0 !important; height: 180px; width: 240px;">
+          					            											<img class="dj-image" src="../images/%d0%9e%d0%a1%d0%9c%d0%a1/WhatsApp_Image_2025-12-19_at_08.53.11.jpg" alt="ОСМС 5"  style="width: 100%; height: auto;"/>
+																									
+						
+					</li>
+                        	</ul>
+        </div>
+                <div id="navigation215" class="navigation-container" style="top: 16.666666666667%; margin: 0 0.33557046979866%;">
+        	        	<img id="prev215" class="prev-button showOnHover" src="../modules/mod_djimageslider/themes/default/images/prev.png" alt="Previous" tabindex="0" />
+			<img id="next215" class="next-button showOnHover" src="../modules/mod_djimageslider/themes/default/images/next.png" alt="Next" tabindex="0" />
+						        </div>
+                    </div>
+</div>
+</div>
+<div class="djslider-end" style="clear: both" tabindex="0"></div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div id="footer">
+		<div class="container">
+			<div class="row">
+				<div class="green clearfix">
+					<div class="col-xs-4">
+						<div class="box-wrap">
+							<p>Call center</p>
+							<div class="phone"><i class="fa fa-headphones"></i> 3000-103</div>
+						</div>
+						<div class="social-wrap box-wrap">
+							<p>Мы в соц. сетях</p>
+							<ul>
+								<li><a href="#"><i class="fa fa-twitter"></i></a></li>
+								<li><a href="#"><i class="fa fa-facebook"></i></a></li>
+								<li><a href="#"><i class="fa fa-vk"></i></a></li>
+							</ul>
+						</div>
+					</div>
+					<div class="col-xs-5">
+						<div class="desc">
+							<p>&copy; 2026  ЦЕНТР ПСИХИЧЕСКОГО ЗДОРОВЬЯ</p>
+						</div>
+					</div>
+					<div class="col-xs-3">
+						<div class="box-wrap right">
+							<script type="text/javascript" src="../../vk.com/dist/public/api/openapi.6ed04a4cc80655f4384429e1d969f6ffe00d.js?139"></script>
+
+							
+							
+							<p class="pull-right"><a href="https://zeronetech.kz/" target="_blank">Zerone Technology</a></p>
+							<br>
+							<p class="pull-right">
+								<a href="#" id="back-top">
+									Back to Top								</a>
+							</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="social-share-wrap">
+		<script type="text/javascript">(function() {
+  if (window.pluso)if (typeof window.pluso.start == "function") return;
+  if (window.ifpluso==undefined) { window.ifpluso = 1;
+    var d = document, s = d.createElement('script'), g = 'getElementsByTagName';
+    s.type = 'text/javascript'; s.charset='UTF-8'; s.async = true;
+    s.src = ('https:' == window.location.protocol ? 'https' : 'http')  + '://share.pluso.ru/pluso-like.js';
+    var h=d[g]('body')[0];
+    h.appendChild(s);
+  }})();</script>
+<div class="pluso" data-background="#ebebeb" data-options="medium,square,line,vertical,counter,theme=01" data-services="vkontakte,odnoklassniki,facebook,twitter,google,moimir,email,print" data-url="http://gncmsk.kz" data-title="ГКП на ПХВ &quot;ГОРОДСКОЙ НАРКОЛОГИЧЕСКИЙ ЦЕНТР МЕДИКО-СОЦИАЛЬНОЙ КОРРЕКЦИИ&quot;" data-description="Городской наркологический центр медико-социальной коррекции"></div>
+	</div>
+	<!-- Optimized loading JS Start -->
+	<script>var scr = {"scripts":[
+		{"src" : "/templates/gncmsk/js/libs.min.js", "async" : false},
+		{"src" : "/templates/gncmsk/js/common.js", "async" : false}
+		]};!function(t,n,r){"use strict";var c=function(t){if("[object Array]"!==Object.prototype.toString.call(t))return!1;for(var r=0;r<t.length;r++){var c=n.createElement("script"),e=t[r];c.src=e.src,c.async=e.async,n.body.appendChild(c)}return!0};t.addEventListener?t.addEventListener("load",function(){c(r.scripts);},!1):t.attachEvent?t.attachEvent("onload",function(){c(r.scripts)}):t.onload=function(){c(r.scripts)}}(window,document,scr);
+	</script>
+	
+       <!-- BEGIN JIVOSITE CODE {literal} -->
+<script type='text/javascript'>
+(function(){ var widget_id = '11S4ezMKDm';var d=document;var w=window;function l(){
+  var s = document.createElement('script'); s.type = 'text/javascript'; s.async = true;
+  s.src = '//code.jivosite.com/script/widget/'+widget_id
+    ; var ss = document.getElementsByTagName('script')[0]; ss.parentNode.insertBefore(s, ss);}
+  if(d.readyState=='complete'){l();}else{if(w.attachEvent){w.attachEvent('onload',l);}
+  else{w.addEventListener('load',l,false);}}})();
+</script>
+<!-- {/literal} END JIVOSITE CODE -->
+</body>
+
+<!-- Mirrored from cpzalmaty.kz/kz/zha-aly-tar?start=80 by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 22 Feb 2026 11:45:22 GMT -->
+</html>
